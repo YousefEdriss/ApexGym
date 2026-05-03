@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Member Reviews — APEX GYM | New Cairo, Egypt</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">APEX<span>GYM</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="reviews.html" class="active">Reviews</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="contact.html" class="btn btn-primary" style="padding:10px 22px;">Join Now</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="reviews.html">Reviews</a>
+  <a href="contact.html">Contact</a>
+  <a href="contact.html" class="btn btn-primary btn-lg" style="margin-top:16px;">Join Now</a>
+</div>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="container">
+    <div class="page-hero-content animate-fade-up">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span>›</span>
+        <span>Reviews</span>
+      </div>
+      <div class="section-tag">Real Members. Real Results.</div>
+      <h1>What Our <span class="gradient-text">Community</span> Says</h1>
+      <p>Don't take our word for it — hear directly from the people who train here every day, sweat every session, and transform their lives at APEX.</p>
+    </div>
+  </div>
+</section>
+
+<!-- RATING OVERVIEW -->
+<section style="background:var(--bg-primary);padding:80px 0;">
+  <div class="container">
+    <div class="rating-main animate-fade-up">
+      <div class="rating-big">
+        <h2>4.9</h2>
+        <div class="stars">★★★★★</div>
+        <p>Based on 340+ reviews</p>
+      </div>
+      <div class="rating-bars">
+        <div class="rating-bar-item">
+          <span class="rating-bar-label">5 ★</span>
+          <div class="rating-bar-track"><div class="rating-bar-fill" data-width="92%"></div></div>
+          <span class="rating-bar-count">314</span>
+        </div>
+        <div class="rating-bar-item">
+          <span class="rating-bar-label">4 ★</span>
+          <div class="rating-bar-track"><div class="rating-bar-fill" data-width="6%"></div></div>
+          <span class="rating-bar-count">20</span>
+        </div>
+        <div class="rating-bar-item">
+          <span class="rating-bar-label">3 ★</span>
+          <div class="rating-bar-track"><div class="rating-bar-fill" data-width="1.5%"></div></div>
+          <span class="rating-bar-count">5</span>
+        </div>
+        <div class="rating-bar-item">
+          <span class="rating-bar-label">2 ★</span>
+          <div class="rating-bar-track"><div class="rating-bar-fill" data-width="0.5%"></div></div>
+          <span class="rating-bar-count">1</span>
+        </div>
+        <div class="rating-bar-item">
+          <span class="rating-bar-label">1 ★</span>
+          <div class="rating-bar-track"><div class="rating-bar-fill" data-width="0%"></div></div>
+          <span class="rating-bar-count">0</span>
+        </div>
+      </div>
+      <div style="text-align:center;">
+        <div style="display:flex;flex-direction:column;gap:16px;">
+          <div style="padding:20px 28px;background:var(--bg-secondary);border-radius:16px;border:1px solid rgba(0,223,129,0.1);">
+            <div style="font-size:2rem;font-weight:800;color:var(--accent);margin-bottom:4px;">98%</div>
+            <div style="font-size:0.85rem;color:var(--text-secondary);">Would recommend</div>
+          </div>
+          <div style="padding:20px 28px;background:var(--bg-secondary);border-radius:16px;border:1px solid rgba(0,223,129,0.1);">
+            <div style="font-size:2rem;font-weight:800;color:var(--accent);margin-bottom:4px;">340+</div>
+            <div style="font-size:0.85rem;color:var(--text-secondary);">Total reviews</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FILTER TAGS -->
+<section style="background:var(--bg-secondary);padding:40px 0 0;">
+  <div class="container">
+    <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center;">
+      <span style="font-size:0.8rem;color:var(--text-muted);font-weight:600;text-transform:uppercase;letter-spacing:0.08em;margin-right:4px;">Filter by:</span>
+      <button onclick="filterReviews('all',this)" class="filter-btn active-filter" style="padding:8px 20px;border-radius:50px;border:1px solid rgba(0,223,129,0.4);background:var(--accent);color:var(--bg-primary);font-size:0.82rem;font-weight:700;cursor:pointer;font-family:inherit;transition:all 0.2s;">All Programs</button>
+      <button onclick="filterReviews('strength',this)" class="filter-btn" style="padding:8px 20px;border-radius:50px;border:1px solid rgba(0,223,129,0.3);background:transparent;color:var(--text-secondary);font-size:0.82rem;font-weight:600;cursor:pointer;font-family:inherit;transition:all 0.2s;">Strength</button>
+      <button onclick="filterReviews('hiit',this)" class="filter-btn" style="padding:8px 20px;border-radius:50px;border:1px solid rgba(0,223,129,0.3);background:transparent;color:var(--text-secondary);font-size:0.82rem;font-weight:600;cursor:pointer;font-family:inherit;transition:all 0.2s;">HIIT</button>
+      <button onclick="filterReviews('boxing',this)" class="filter-btn" style="padding:8px 20px;border-radius:50px;border:1px solid rgba(0,223,129,0.3);background:transparent;color:var(--text-secondary);font-size:0.82rem;font-weight:600;cursor:pointer;font-family:inherit;transition:all 0.2s;">Boxing</button>
+      <button onclick="filterReviews('crossfit',this)" class="filter-btn" style="padding:8px 20px;border-radius:50px;border:1px solid rgba(0,223,129,0.3);background:transparent;color:var(--text-secondary);font-size:0.82rem;font-weight:600;cursor:pointer;font-family:inherit;transition:all 0.2s;">CrossFit</button>
+      <button onclick="filterReviews('personal',this)" class="filter-btn" style="padding:8px 20px;border-radius:50px;border:1px solid rgba(0,223,129,0.3);background:transparent;color:var(--text-secondary);font-size:0.82rem;font-weight:600;cursor:pointer;font-family:inherit;transition:all 0.2s;">Personal Training</button>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS GRID -->
+<section style="background:var(--bg-secondary);padding:48px 0 100px;">
+  <div class="container">
+    <div class="reviews-grid" id="reviews-grid">
+
+      <!-- Review 1 -->
+      <div class="review-card animate-fade-up" data-program="personal">
+        <div class="review-header">
+          <img class="review-avatar" src="https://ui-avatars.com/api/?name=Mohamed+El-Sayed&background=03624C&color=00DF81&bold=true&rounded=true&size=128" alt="Mohamed El-Sayed">
+          <div>
+            <div class="reviewer-name">Mohamed El-Sayed</div>
+            <div class="reviewer-since">Member since January 2023</div>
+          </div>
+        </div>
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"APEX completely transformed my body and mindset. The coaches are world-class and the atmosphere is electric. I lost 30kg in 10 months and genuinely feel like a different person. Best gym in Cairo — no contest."</p>
+        <div class="review-program">💪 Personal Training Program</div>
+      </div>
+
+      <!-- Review 2 -->
+      <div class="review-card animate-fade-up delay-100" data-program="hiit">
+        <div class="review-header">
+          <img class="review-avatar" src="https://ui-avatars.com/api/?name=Nour+Ibrahim&background=06302B&color=2CC295&bold=true&rounded=true&size=128" alt="Nour Ibrahim">
+          <div>
+            <div class="reviewer-name">Nour Ibrahim</div>
+            <div class="reviewer-since">Member since March 2024</div>
+          </div>
+        </div>
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"I was nervous joining a gym for the first time, but the APEX community welcomed me like family. Six months in and I've never felt stronger or more confident. The HIIT classes are addictive in the best way!"</p>
+        <div class="review-program">⚡ HIIT Training</div>
+      </div>
+
+      <!-- Review 3 -->
+      <div class="review-card animate-fade-up delay-200" data-program="boxing">
+        <div class="review-header">
+          <img class="review-avatar" src="https://ui-avatars.com/api/?name=Khaled+Mahmoud&background=03624C&color=00DF81&bold=true&rounded=true&size=128" alt="Khaled Mahmoud">
+          <div>
+            <div class="reviewer-name">Khaled Mahmoud</div>
+            <div class="reviewer-since">Member since August 2022</div>
+          </div>
+        </div>
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"The boxing program here is insane. Coach Omar is an absolute legend — technical, motivating, and real. I drive all the way from Maadi just for this gym. The commute is 100% worth it every single time."</p>
+        <div class="review-program">🥊 Boxing &amp; MMA</div>
+      </div>
+
+      <!-- Review 4 -->
+      <div class="review-card animate-fade-up" data-program="hiit">
+        <div class="review-header">
+          <img class="review-avatar" src="https://ui-avatars.com/api/?name=Fatima+Hassan&background=0B453A&color=2CC295&bold=true&rounded=true&size=128" alt="Fatima Hassan">
+          <div>
+            <div class="reviewer-name">Fatima Hassan</div>
+            <div class="reviewer-since">Member since May 2023</div>
+          </div>
+        </div>
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"Finally a gym in Egypt that takes women's fitness seriously! The atmosphere is welcoming, the female coaches are incredible, and the variety of classes keeps me coming back every single day. APEX changed my life."</p>
+        <div class="review-program">⚡ HIIT &amp; Yoga Classes</div>
+      </div>
+
+      <!-- Review 5 -->
+      <div class="review-card animate-fade-up delay-100" data-program="strength">
+        <div class="review-header">
+          <img class="review-avatar" src="https://ui-avatars.com/api/?name=Youssef+Ali&background=03624C&color=00DF81&bold=true&rounded=true&size=128" alt="Youssef Ali">
+          <div>
+            <div class="reviewer-name">Youssef Ali</div>
+            <div class="reviewer-since">Member since October 2021</div>
+          </div>
+        </div>
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"I've trained at gyms in Dubai, London, and New York — and APEX genuinely competes at that level. The equipment is premium, the coaching is professional, and the energy is unmatched. Proud that this exists in Egypt!"</p>
+        <div class="review-program">🏋️ Strength &amp; Conditioning</div>
+      </div>
+
+      <!-- Review 6 -->
+      <div class="review-card animate-fade-up delay-200" data-program="hiit">
+        <div class="review-header">
+          <img class="review-avatar" src="https://ui-avatars.com/api/?name=Reem+Abdullah&background=06302B&color=2CC295&bold=true&rounded=true&size=128" alt="Reem Abdullah">
+          <div>
+            <div class="reviewer-name">Reem Abdullah</div>
+            <div class="reviewer-since">Member since February 2024</div>
+          </div>
+        </div>
+        <div class="review-stars">★★★★☆</div>
+        <p class="review-text">"Great facilities and an amazing vibe. The HIIT classes are brutal in the absolute best way possible. I only wish they had slightly more parking — it fills up fast during peak hours. But the gym itself? 10/10."</p>
+        <div class="review-program">⚡ HIIT Training</div>
+      </div>
+
+      <!-- Review 7 -->
+      <div class="review-card animate-fade-up" data-program="personal">
+        <div class="review-header">
+          <img class="review-avatar" src="https://ui-avatars.com/api/?name=Omar+Sharaf&background=03624C&color=00DF81&bold=true&rounded=true&size=128" alt="Omar Sharaf">
+          <div>
+            <div class="reviewer-name">Omar Sharaf</div>
+            <div class="reviewer-since">Member since June 2022</div>
+          </div>
+        </div>
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"Coach Ahmed's personal training program literally changed my life. Lost 25kg in 8 months, built actual muscle, and completely rewired my relationship with food and fitness. Worth every single penny. No exaggeration."</p>
+        <div class="review-program">💪 Personal Training</div>
+      </div>
+
+      <!-- Review 8 -->
+      <div class="review-card animate-fade-up delay-100" data-program="strength">
+        <div class="review-header">
+          <img class="review-avatar" src="https://ui-avatars.com/api/?name=Sara+Mostafa&background=0B453A&color=2CC295&bold=true&rounded=true&size=128" alt="Sara Mostafa">
+          <div>
+            <div class="reviewer-name">Sara Mostafa</div>
+            <div class="reviewer-since">Member since September 2023</div>
+          </div>
+        </div>
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"APEX isn't just a gym — it's a lifestyle. The community here pushes you to be the best version of yourself every single day. I came in wanting to get fit and left with a whole new squad. Absolutely love this place."</p>
+        <div class="review-program">🏋️ Strength Training</div>
+      </div>
+
+      <!-- Review 9 -->
+      <div class="review-card animate-fade-up delay-200" data-program="crossfit">
+        <div class="review-header">
+          <img class="review-avatar" src="https://ui-avatars.com/api/?name=Hamza+El-Rashid&background=03624C&color=00DF81&bold=true&rounded=true&size=128" alt="Hamza El-Rashid">
+          <div>
+            <div class="reviewer-name">Hamza El-Rashid</div>
+            <div class="reviewer-since">Member since April 2023</div>
+          </div>
+        </div>
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"Joined for CrossFit and stayed for the entire APEX experience. The energy at 6AM is absolutely unmatched — how this many people are this motivated at dawn is genuinely inspiring. Coach Youssef's WODs are brutal. I'm addicted."</p>
+        <div class="review-program">🔥 CrossFit</div>
+      </div>
+
+      <!-- Review 10 -->
+      <div class="review-card animate-fade-up" data-program="hiit">
+        <div class="review-header">
+          <img class="review-avatar" src="https://ui-avatars.com/api/?name=Layla+Farouk&background=06302B&color=2CC295&bold=true&rounded=true&size=128" alt="Layla Farouk">
+          <div>
+            <div class="reviewer-name">Layla Farouk</div>
+            <div class="reviewer-since">Member since November 2022</div>
+          </div>
+        </div>
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"Best investment I've ever made for my health, full stop. The yoga classes are peaceful and restorative, the HIIT sessions are absolutely wild, and the community ties it all together. APEX is genuinely special."</p>
+        <div class="review-program">⚡ HIIT &amp; Yoga</div>
+      </div>
+
+      <!-- Review 11 -->
+      <div class="review-card animate-fade-up delay-100" data-program="strength">
+        <div class="review-header">
+          <img class="review-avatar" src="https://ui-avatars.com/api/?name=Amr+Hussein&background=03624C&color=00DF81&bold=true&rounded=true&size=128" alt="Amr Hussein">
+          <div>
+            <div class="reviewer-name">Amr Hussein</div>
+            <div class="reviewer-since">Member since July 2023</div>
+          </div>
+        </div>
+        <div class="review-stars">★★★★☆</div>
+        <p class="review-text">"Solid gym with genuinely great equipment and incredibly knowledgeable trainers. The strength programming is legit science-backed. The app booking system could be smoother during peak sign-up periods, but otherwise a total 10/10."</p>
+        <div class="review-program">🏋️ Strength Training</div>
+      </div>
+
+      <!-- Review 12 -->
+      <div class="review-card animate-fade-up delay-200" data-program="crossfit">
+        <div class="review-header">
+          <img class="review-avatar" src="https://ui-avatars.com/api/?name=Mariam+Saleh&background=0B453A&color=2CC295&bold=true&rounded=true&size=128" alt="Mariam Saleh">
+          <div>
+            <div class="reviewer-name">Mariam Saleh</div>
+            <div class="reviewer-since">Member since January 2024</div>
+          </div>
+        </div>
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"I recommended APEX to my entire friend group and now we all train together every week. The CrossFit group classes are an absolute highlight — the way the coaches build team energy is something else. APEX is home."</p>
+        <div class="review-program">🔥 CrossFit</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+  <div class="container">
+    <div class="cta-inner animate-fade-up">
+      <div class="section-tag" style="justify-content:center;">Join 2,000+ Members</div>
+      <h2>Write Your Own <span class="gradient-text">Success Story</span></h2>
+      <p>Every transformation you just read started with a single decision — the decision to show up. Your story starts today.</p>
+      <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;">
+        <a href="contact.html" class="btn btn-primary btn-lg">Start for Free <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="about.html" class="btn btn-outline btn-lg">Meet Our Coaches</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">APEX<span>GYM</span></div>
+        <p class="footer-desc">Egypt's most elite fitness experience. We don't just build bodies — we forge champions. Est. 2018, New Cairo.</p>
+        <div class="social-links">
+          <a href="#" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="social-link"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="#" class="social-link"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="social-link"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="reviews.html">Reviews</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Programs</h4>
+        <ul>
+          <li><a href="#">Strength Training</a></li>
+          <li><a href="#">HIIT Classes</a></li>
+          <li><a href="#">Boxing &amp; MMA</a></li>
+          <li><a href="#">CrossFit</a></li>
+          <li><a href="#">Personal Training</a></li>
+          <li><a href="#">Yoga &amp; Mobility</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <div class="footer-contact-item">
+          <span>📍</span><p>45 El-Teseen Street, New Cairo<br>Cairo, Egypt</p>
+        </div>
+        <div class="footer-contact-item">
+          <span>📞</span><p>+20 2 2615 4321</p>
+        </div>
+        <div class="footer-contact-item">
+          <span>✉️</span><p>info@apexgym.eg</p>
+        </div>
+        <div class="footer-contact-item">
+          <span>⏰</span><p>Sat – Thu: 6AM – 11PM<br>Friday: 8AM – 10PM</p>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 APEX GYM. All rights reserved.</p>
+      <p>New Cairo, Cairo, Egypt 🇪🇬</p>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+<script>
+function filterReviews(program, btn) {
+  // Update button styles
+  document.querySelectorAll('.filter-btn').forEach(b => {
+    b.style.background = 'transparent';
+    b.style.color = 'var(--text-secondary)';
+    b.style.borderColor = 'rgba(0,223,129,0.3)';
+  });
+  btn.style.background = 'var(--accent)';
+  btn.style.color = 'var(--bg-primary)';
+  btn.style.borderColor = 'var(--accent)';
+
+  document.querySelectorAll('.review-card').forEach(card => {
+    if (program === 'all' || card.dataset.program === program) {
+      card.style.display = '';
+      setTimeout(() => { card.style.opacity = '1'; card.style.transform = ''; }, 10);
+    } else {
+      card.style.opacity = '0';
+      card.style.transform = 'scale(0.95)';
+      setTimeout(() => { card.style.display = 'none'; }, 300);
+    }
+  });
+}
+</script>
+</body>
+</html>

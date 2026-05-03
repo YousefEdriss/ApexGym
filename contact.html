@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us — APEX GYM | New Cairo, Egypt</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">APEX<span>GYM</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="reviews.html">Reviews</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+      <li><a href="contact.html" class="btn btn-primary" style="padding:10px 22px;">Join Now</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="reviews.html">Reviews</a>
+  <a href="contact.html">Contact</a>
+  <a href="contact.html" class="btn btn-primary btn-lg" style="margin-top:16px;">Join Now</a>
+</div>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="container">
+    <div class="page-hero-content animate-fade-up">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span>›</span>
+        <span>Contact</span>
+      </div>
+      <div class="section-tag">Get in Touch</div>
+      <h1>Let's Start Your <span class="gradient-text">Journey</span></h1>
+      <p>Book a free trial, ask about memberships, or just come see what APEX is all about. We're here for you.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT SECTION -->
+<section style="background:var(--bg-primary);padding:var(--section-pad)">
+  <div class="container">
+    <div class="contact-layout">
+
+      <!-- INFO -->
+      <div class="animate-fade-up">
+        <h2>Find Us &amp; <span class="gradient-text">Reach Out</span></h2>
+        <p>Whether you're ready to join, have questions about our programs, or want to book a free trial — we'd love to hear from you.</p>
+        <div class="contact-cards">
+          <div class="contact-card">
+            <div class="contact-card-icon">📍</div>
+            <div>
+              <h4>Location</h4>
+              <p>45 El-Teseen Street, 5th Settlement<br>New Cairo, Cairo, Egypt</p>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-card-icon">📞</div>
+            <div>
+              <h4>Phone</h4>
+              <p>+20 2 2615 4321<br>+20 100 555 7890 (WhatsApp)</p>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-card-icon">✉️</div>
+            <div>
+              <h4>Email</h4>
+              <p>info@apexgym.eg<br>join@apexgym.eg</p>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-card-icon">⏰</div>
+            <div>
+              <h4>Opening Hours</h4>
+              <table class="hours-table">
+                <tr><td>Saturday – Thursday</td><td>6:00 AM – 11:00 PM</td></tr>
+                <tr><td>Friday</td><td>8:00 AM – 10:00 PM</td></tr>
+                <tr><td>Public Holidays</td><td>8:00 AM – 8:00 PM</td></tr>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- Membership Pricing Teaser -->
+        <div style="margin-top:36px;padding:28px;background:var(--bg-secondary);border-radius:16px;border:1px solid rgba(0,223,129,0.1);">
+          <p style="font-size:0.76rem;font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:0.12em;margin-bottom:16px;">Membership Plans</p>
+          <div style="display:flex;flex-direction:column;gap:12px;">
+            <div style="display:flex;justify-content:space-between;align-items:center;padding-bottom:10px;border-bottom:1px solid rgba(255,255,255,0.05);">
+              <span style="font-weight:600;font-size:0.95rem;">Monthly</span>
+              <span style="color:var(--accent);font-weight:700;">EGP 1,200 / mo</span>
+            </div>
+            <div style="display:flex;justify-content:space-between;align-items:center;padding-bottom:10px;border-bottom:1px solid rgba(255,255,255,0.05);">
+              <span style="font-weight:600;font-size:0.95rem;">Quarterly</span>
+              <span style="color:var(--accent);font-weight:700;">EGP 3,000 / 3 mo</span>
+            </div>
+            <div style="display:flex;justify-content:space-between;align-items:center;">
+              <span style="font-weight:600;font-size:0.95rem;">Annual</span>
+              <span style="color:var(--accent);font-weight:700;">EGP 9,600 / yr</span>
+            </div>
+          </div>
+          <p style="font-size:0.82rem;color:var(--text-muted);margin-top:14px;">* First session is always free. No commitment required.</p>
+        </div>
+      </div>
+
+      <!-- FORM -->
+      <div class="contact-form-wrapper animate-fade-up delay-200">
+        <h3>Send Us a Message</h3>
+        <form id="contact-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">First Name</label>
+              <input type="text" id="fname" placeholder="Your first name" required>
+            </div>
+            <div class="form-group">
+              <label for="lname">Last Name</label>
+              <input type="text" id="lname" placeholder="Your last name" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="your@email.com" required>
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" placeholder="+20 1XX XXX XXXX">
+          </div>
+          <div class="form-group">
+            <label for="interest">I'm Interested In</label>
+            <select id="interest">
+              <option value="" disabled selected>Select a program or inquiry</option>
+              <option>Free Trial Session</option>
+              <option>Monthly Membership</option>
+              <option>Personal Training</option>
+              <option>Strength &amp; Conditioning</option>
+              <option>HIIT Classes</option>
+              <option>Boxing &amp; MMA</option>
+              <option>CrossFit</option>
+              <option>Yoga &amp; Mobility</option>
+              <option>Corporate / Group Packages</option>
+              <option>General Inquiry</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" placeholder="Tell us about your fitness goals, questions, or anything else..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-lg form-submit" style="width:100%;">
+            Send Message <i class="fa-solid fa-paper-plane"></i>
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MAP SECTION -->
+<section style="background:var(--bg-secondary);padding:0;">
+  <div style="position:relative;height:420px;overflow:hidden;background:linear-gradient(135deg,var(--bg-secondary) 0%,var(--pine) 100%);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:16px;border-top:1px solid rgba(0,223,129,0.08);">
+    <!-- Decorative grid pattern -->
+    <div style="position:absolute;inset:0;background-image:linear-gradient(rgba(0,223,129,0.04) 1px,transparent 1px),linear-gradient(90deg,rgba(0,223,129,0.04) 1px,transparent 1px);background-size:50px 50px;"></div>
+    <div style="position:relative;z-index:1;text-align:center;">
+      <div style="font-size:4rem;margin-bottom:16px;">📍</div>
+      <h3 style="font-size:1.4rem;font-weight:700;margin-bottom:8px;">45 El-Teseen Street, New Cairo</h3>
+      <p style="color:var(--text-secondary);font-size:0.95rem;margin-bottom:24px;">5th Settlement, Cairo, Egypt — Near Cairo Festival City Mall</p>
+      <a href="https://maps.google.com/?q=New+Cairo+Egypt" target="_blank" rel="noopener" class="btn btn-outline">
+        <i class="fa-solid fa-map"></i> Open in Google Maps
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- SOCIAL CTA -->
+<section style="background:var(--bg-primary);padding:64px 0;">
+  <div class="container">
+    <div class="text-center animate-fade-up">
+      <div class="section-tag" style="justify-content:center;">Stay Connected</div>
+      <h2 class="section-title" style="margin-bottom:8px;">Follow <span class="gradient-text">@apexgym.eg</span></h2>
+      <p class="section-subtitle" style="margin:0 auto 32px;">Daily workouts, transformation stories, and behind-the-scenes content.</p>
+      <div style="display:flex;justify-content:center;gap:16px;flex-wrap:wrap;">
+        <a href="#" class="btn btn-outline"><i class="fa-brands fa-instagram"></i> Instagram</a>
+        <a href="#" class="btn btn-outline"><i class="fa-brands fa-tiktok"></i> TikTok</a>
+        <a href="#" class="btn btn-outline"><i class="fa-brands fa-facebook-f"></i> Facebook</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">APEX<span>GYM</span></div>
+        <p class="footer-desc">Egypt's most elite fitness experience. We don't just build bodies — we forge champions. Est. 2018, New Cairo.</p>
+        <div class="social-links">
+          <a href="#" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="social-link"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="#" class="social-link"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="social-link"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="reviews.html">Reviews</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Programs</h4>
+        <ul>
+          <li><a href="#">Strength Training</a></li>
+          <li><a href="#">HIIT Classes</a></li>
+          <li><a href="#">Boxing &amp; MMA</a></li>
+          <li><a href="#">CrossFit</a></li>
+          <li><a href="#">Personal Training</a></li>
+          <li><a href="#">Yoga &amp; Mobility</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <div class="footer-contact-item">
+          <span>📍</span><p>45 El-Teseen Street, New Cairo<br>Cairo, Egypt</p>
+        </div>
+        <div class="footer-contact-item">
+          <span>📞</span><p>+20 2 2615 4321</p>
+        </div>
+        <div class="footer-contact-item">
+          <span>✉️</span><p>info@apexgym.eg</p>
+        </div>
+        <div class="footer-contact-item">
+          <span>⏰</span><p>Sat – Thu: 6AM – 11PM<br>Friday: 8AM – 10PM</p>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 APEX GYM. All rights reserved.</p>
+      <p>New Cairo, Cairo, Egypt 🇪🇬</p>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
